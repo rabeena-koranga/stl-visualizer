@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STL Visualizer 🚀</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- ================= SIDEBAR ================= -->
+    <div class="sidebar">
+        <h2>⚡ STL Lab</h2>
+
+        <!-- DATA STRUCTURES -->
+        <div class="menu">
+            <p>Data Structures</p>
+            <button onclick="runVector()">📦 Vector</button>
+            <button onclick="runStack()">📚 Stack</button>
+            <button onclick="runQueue()">🚶 Queue</button>
+            <button onclick="runSet()">🔢 Set</button>
+        </div>
+
+        <!-- ALGORITHMS -->
+        <div class="menu">
+            <p>Algorithms</p>
+            <button onclick="runSorting()">📊 Sorting</button>
+        </div>
+
+        <!-- GRAPH -->
+        <div class="menu">
+            <p>Graph</p>
+            <button onclick="runGraph()">🌐 BFS</button>
+            <button onclick="runDFS()">🔍 DFS</button>
+            <button onclick="runDijkstra()">⚡ Dijkstra</button>
+        </div>
+
+    </div>
+
+    <!-- ================= MAIN ================= -->
+    <div class="main">
+
+        <!-- HEADER -->
+        <div class="header">
+            <h1>🚀 STL Visualizer Dashboard</h1>
+
+            <div class="header-right">
+                <button onclick="toggleTheme()">🌙 Theme</button>
+                <button onclick="clearUI()">🧹 Clear</button>
+            </div>
+        </div>
+
+        <!-- STATUS BAR -->
+        <div class="status">
+            <p id="statusText">Ready to visualize 🚀</p>
+        </div>
+
+        <!-- VISUALIZER -->
+        <div id="visualizer">
+            <div class="placeholder">
+                <p>👈 Select a data structure or algorithm</p>
+                <p style="font-size:14px; margin-top:10px; opacity:0.6;">
+                    Visual output will appear here
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- SCRIPT -->
+<script src="./script.js"></script>
+
+</body>
+</html>
